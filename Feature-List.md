@@ -1,6 +1,6 @@
-Welcome to the uber_eats_group_project wiki!
+Welcome to the YummyEats wiki!
 
-[UberEats](https://www.ubereats.com/)
+Inspired by: [UberEats](https://www.ubereats.com/)
 
 Restaurants (full CRUD)
 * Users should be able to view all restaurants for delivery.

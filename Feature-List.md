@@ -5,7 +5,7 @@ https://dbdiagram.io/d/650a05d902bd1c4a5ee29bf3
 
 Inspired by: [UberEats](https://www.ubereats.com/)
 
-Restaurants (full CRUD)
+# Restaurants (full CRUD)
 1. Users should be able to view all restaurants for delivery.
 1. Users should be able to create a restaurant.
 1. Users should be able to update their restaurant(s).

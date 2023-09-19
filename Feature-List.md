@@ -8,22 +8,22 @@ Restaurants (full CRUD)
 * Users should be able to update their restaurant(s).
 * Users should be able to delete their restaurant(s).
 
-Reviews ( partial CR&D)
+Reviews (full CRUD)
 * Users should be able to view all reviews on a restaurant.
 * Users should be able to create a review for a restaurant.
 * Users should be able to update their review for a restaurant.
 * Users should be able to delete their review from a restaurant.
 
-Shopping Cart (full CRUD)
+Shopping Cart (partial CR&D)
 * Users should be able to view all products added to their cart.
 * Users should be able to add products to their shopping cart.
 * Users should be able to remove products from their shopping cart.
-* Users should be able to preform a "transaction" to complete their purchase.
+_* Users should be able to preform a "transaction" to complete their purchase._
 
 Menu Items (partial CR&D)
 * Users should be able to view all menu items for a restaurant.
 * Users should be able to add menu items to their restaurants.
-* Users should be able to update menu items on their restaurants.
+_* Users should be able to update menu items on their restaurants._
 * Users should be able to delete menu items from their restaurants.
 
 Bonus: Search

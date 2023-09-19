@@ -18,6 +18,10 @@ Reviews (full CRUD)
 1. Users should be able to delete their review from a restaurant.
 
 Users (full CRUD - counts as partial)
+1. Users should be able to view their own account details.
+1. Users should be able to create an account via Sign-Up.
+1. Users should be able to update their own account details.
+1. Users should be able to delete their own account. 
 
 Menu Items (partial CR&D)
 1. Users should be able to view all menu items for a restaurant.

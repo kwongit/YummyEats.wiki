@@ -18,18 +18,12 @@ Shopping Cart (partial CR&D)
 * Users should be able to view all products added to their cart.
 * Users should be able to add products to their shopping cart.
 * Users should be able to remove products from their shopping cart.
-_ Users should be able to preform a "transaction" to complete their purchase._
+
+Users should be able to preform a "transaction" to complete their purchase.
 
 Menu Items (partial CR&D)
 * Users should be able to view all menu items for a restaurant.
 * Users should be able to add menu items to their restaurants.
-_ Users should be able to update menu items on their restaurants._
 * Users should be able to delete menu items from their restaurants.
 
-Bonus: Search
-* Users should be able to search for restaurants.
-* Users should be able to view the results of their search.
-
-Bonus: Past Order/Reorder
-* Users should be able to view their past orders.
-* Users should be able to reorder any of their past orders.
+Users should be able to update menu items on their restaurants.

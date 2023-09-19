@@ -3,10 +3,10 @@ Welcome to the YummyEats wiki!
 Inspired by: [UberEats](https://www.ubereats.com/)
 
 Restaurants (full CRUD)
-* Users should be able to view all restaurants for delivery.
-* Users should be able to create a restaurant.
-* Users should be able to update their restaurant(s).
-* Users should be able to delete their restaurant(s).
+1. Users should be able to view all restaurants for delivery.
+1. Users should be able to create a restaurant.
+1. Users should be able to update their restaurant(s).
+1. Users should be able to delete their restaurant(s).
 
 Reviews (full CRUD)
 * Users should be able to view all reviews on a restaurant.

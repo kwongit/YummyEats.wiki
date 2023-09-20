@@ -2,16 +2,29 @@
 
 I want to order food from nearby restaurants so that I can enjoy a convenient meal without leaving my location.
 
- 
+# Feature: Log In
+
+* As a site visitor (when not signed in), I want to be able to sign in from any page.
+* As an authenticated user, I want to refresh any page I'm on and stay signed in.
+* As a website tester, I will have access to a demo account which allows for functionalities reserved only for authenticated users.
+
+# Feature: User Menu and Log Out
+
+* As an authenticated user (signed in), I want to be able to sign out from any page.
+* As an authenticated user, I want to be able to access my account information from any page.
+
+# Feature: Sign Up
+
+* As a site visitor, I want to quickly create an account from any non-directory page.
+* As a new user, I want to be able to automatically sign in when I create a new account.
+* As a site visitor, if I make a mistake while creating my account, I want to be able to see messages notifying me of what is wrong (could be one or more errors).
 
 **Acceptance Criteria:**
 
 1.  As a user I am able to create an account via Sign-Up.
-2.  As an Authenticated user I am able to view my own account details via Log-In and Sign-Up.
 3.  As an Authenticated user I am able to update my own account details.
 4.  As an Authenticated user I am  able to delete my own account.
 5.  As an Authenticated User I can log in and log out.
-6.  as a user I will have access to a demo log in which allows for functionalities reserved only for authenticated
 7. When I open the Yummy Eats app, I see a list of restaurants and food options available for delivery in my current location.
 8. when I click on a restaurant I will go to the restaurant page and I can **view all  menu items** and their details including prices and available items
 9. When I click on a restaurant I will go to the restaurant page and see all  5 star reviews on it.

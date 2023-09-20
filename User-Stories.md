@@ -21,18 +21,25 @@
 
 # Feature: View Restaurant Details
 * As a site visitor or authenticated user, I want to see a banner on the restaurant's details page with:
-1. The name and address
-1. Ratings/reviews, food category
-1. Thumbnail images, names, and prices of all menu items
+  * The name and address
+  * Ratings/reviews, food category
+  * Thumbnail images, names, and prices of all menu items
 
 # Feature: View Menu Item Details
 * As a site visitor or authenticated user, I want to see a thumbnail image of the menu item with:
-** Name and price
-** Description
-** Quantity dropdown
+  * Name and price
+  * Description
+  * Quantity dropdown
 * As an authenticated user, I will see a "Buy Now" button that will enable me to purchase the indicated menu item.
 
 # Feature: View Rating and Reviews
+  * As a site visitor or authenticated user, when viewing the landing page, I want to see the rating of each spot (average rounded to 1 decimal place).
+  * As a site visitor or authenticated user, when viewing the restaurant detail page, I want to see the average rating for the spot rounded to the nearest single decimal place, followed by the number of reviews posted for that spot.
+  * As a site visitor or authenticated user, when viewing the restaurant detail page, I want to see the reviews posted for the restaurant with:
+  * User's first name
+  * Date of review
+  * User's review in text and in starts
+* As an authenticated user, if there are no reviews yet, I should see a prompt encouraging me to leave the first review.
 
 
 

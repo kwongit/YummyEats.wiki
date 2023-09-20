@@ -1,31 +1,41 @@
-**User Story: As a hungry customer,** 
-
-I want to order food from nearby restaurants so that I can enjoy a convenient meal without leaving my location.
-
 # Feature: Log In
-
 * As a site visitor (when not signed in), I want to be able to sign in from any page.
 * As an authenticated user, I want to refresh any page I'm on and stay signed in.
 * As a website tester, I will have access to a demo account which allows for functionalities reserved only for authenticated users.
 
 # Feature: User Menu and Log Out
-
 * As an authenticated user (signed in), I want to be able to sign out from any page.
 * As an authenticated user, I want to be able to access my account information from any page.
 
 # Feature: Sign Up
-
 * As a site visitor, I want to quickly create an account from any page that serves as a directory.
 * As a new user, I want to be able to automatically sign in when I create a new account.
 * As a site visitor, if I make a mistake while creating my account, I want to be able to see messages notifying me of what is wrong (could be one or more errors).
 
-**Acceptance Criteria:**
+# Feature: Manage Account Page
+* As an authenticated user, I am able to update my own account details.
+* As an Authenticated user I am able to delete my own account.
 
-1.  As a user I am able to create an account via Sign-Up.
-3.  As an Authenticated user I am able to update my own account details.
-4.  As an Authenticated user I am able to delete my own account.
-7. When I open the Yummy Eats app, I see a list of restaurants and food options available for delivery in my current location.
-8. when I click on a restaurant I will go to the restaurant page and I can **view all  menu items** and their details including prices and available items
+# Feature: Landing Page - List of All Restaurants
+* As a site visitor or authenticated user, I want to see a list of restaurants I can buy from with a thumbnail image, address, and ratings.
+
+# Feature: View Restaurant Details
+* As a site visitor or authenticated user, I want to see a banner on the restaurant's details page with:
+** The name and address
+** Ratings/reviews, food category
+** Thumbnail images, names, and prices of all menu items
+
+# Feature: View Menu Item Details
+* As a site visitor or authenticated user, I want to see a thumbnail image of the menu item with:
+** Name and price
+** Description
+** Quantity dropdown
+* As an authenticated user, I will see a "Buy Now" button that will enable me to purchase the indicated menu item.
+
+# Feature: View Rating and Reviews
+
+
+
 9. When I click on a restaurant I will go to the restaurant page and see all  5 star reviews on it.
 10. I have the option to rate and create a review on my restaurant experience if I have made a purchase from it.
 11. I can Edit my review if I need to at any time.

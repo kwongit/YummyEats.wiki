@@ -16,7 +16,7 @@
 
 ## Feature: Manage Account Page
 * As an authenticated user, I am able to update my own account details.
-* As an Authenticated user I am able to delete my own account.
+* As an authenticated user I am able to delete my own account.
 
 # Restaurants (FULL CRUD)
 

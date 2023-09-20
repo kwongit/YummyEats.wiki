@@ -57,7 +57,7 @@
 * As a site visitor or authenticated user, when viewing the restaurant detail page, I want to see the reviews posted for the restaurant with:
   * User's first name
   * Date of review
-  * User's review in text and in starts
+  * User's review in text and in stars
 
 ## Feature: Create a review
 * As an authenticated user, when viewing a restaurant's details, I want to leave a review about that restaurant.

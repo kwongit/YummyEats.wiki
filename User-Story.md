@@ -2,7 +2,7 @@
 
 I want to order food from nearby restaurants so that I can enjoy a convenient meal without leaving my location.
 
-I want to provide my services as a restaurant owner and receive orders. 
+ 
 
 **Acceptance Criteria:**
 

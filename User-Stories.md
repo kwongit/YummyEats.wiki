@@ -21,9 +21,9 @@
 
 # Feature: View Restaurant Details
 * As a site visitor or authenticated user, I want to see a banner on the restaurant's details page with:
-** The name and address
-** Ratings/reviews, food category
-** Thumbnail images, names, and prices of all menu items
+- The name and address
+- Ratings/reviews, food category
+- Thumbnail images, names, and prices of all menu items
 
 # Feature: View Menu Item Details
 * As a site visitor or authenticated user, I want to see a thumbnail image of the menu item with:

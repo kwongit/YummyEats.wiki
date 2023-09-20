@@ -18,7 +18,7 @@
 * As an authenticated user, I am able to update my own account details.
 * As an authenticated user I am able to delete my own account.
 
-# Restaurants (FULL CRUD)
+# Restaurants (Full CRUD)
 
 ## Feature: Landing Page - List of All Restaurants
 * As a site visitor or authenticated user, I want to see a list of restaurants I can buy from with a thumbnail image, address, and ratings.
@@ -47,7 +47,7 @@
 * As an authenticated user, I want to delete a restaurant that I own.
 * As an authenticated user, I want to be prompted to confirm deleting a restaurant before it happens.
 
-# Reviews (FULL CRUD)
+# Reviews (Full CRUD)
 
 ## Feature: View Rating and Reviews
 * As a site visitor or authenticated user, when viewing the landing page, I want to see the rating of each restaurant (average rounded to 1 decimal place).

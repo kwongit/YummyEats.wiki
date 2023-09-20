@@ -50,8 +50,8 @@
 # Reviews (FULL CRUD)
 
 ## Feature: View Rating and Reviews
-* As a site visitor or authenticated user, when viewing the landing page, I want to see the rating of each spot (average rounded to 1 decimal place).
-* As a site visitor or authenticated user, when viewing the restaurant detail page, I want to see the average rating for the spot rounded to the nearest single decimal place, followed by the number of reviews posted for that spot.
+* As a site visitor or authenticated user, when viewing the landing page, I want to see the rating of each restaurant (average rounded to 1 decimal place).
+* As a site visitor or authenticated user, when viewing the restaurant detail page, I want to see the average rating for the restaurant rounded to the nearest single decimal place, followed by the number of reviews posted for that restaurant.
 * As an authenticated user, if there are no reviews yet, I should see a prompt encouraging me to leave the first review.
 * As an authenticated user, I should only be able to leave a review if I have not left a review on the restaurant or if I am not the owner of the restaurant.
 * As a site visitor or authenticated user, when viewing the restaurant detail page, I want to see the reviews posted for the restaurant with:

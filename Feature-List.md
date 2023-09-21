@@ -1,8 +1,3 @@
-Welcome to the YummyEats wiki!
-
-DB SCHEMA:
-https://dbdiagram.io/d/650a05d902bd1c4a5ee29bf3
-
 Inspired by: [UberEats](https://www.ubereats.com/)
 
 # Restaurants (full CRUD)

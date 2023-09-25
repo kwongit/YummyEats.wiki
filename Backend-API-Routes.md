@@ -172,7 +172,7 @@ Returns all the restaurants.
           "price": 1,
           "city": "San Francisco",
           "state": "California",
-          "type": "Asian,
+          "type": "Asian",
           "name": "Panda Express",
           "image_url": "https://d1ralsognjng37.cloudfront.net/2c9841a7-c2e5-4202-bcb4-dc7cff46c668.jpeg"
           "created_at": "Mon, 25 Sep 2023 18:11:47 GMT",
@@ -216,7 +216,7 @@ Returns all the restaurants owned (created) by the current user.
           "price": 1,
           "city": "San Francisco",
           "state": "California",
-          "type": "Asian,
+          "type": "Asian",
           "name": "Panda Express",
           "image_url": "https://d1ralsognjng37.cloudfront.net/2c9841a7-c2e5-4202-bcb4-dc7cff46c668.jpeg"
           "created_at": "Mon, 25 Sep 2023 18:11:47 GMT",
@@ -258,7 +258,7 @@ Returns the details of a spot specified by its id.
       "price": 1,
       "city": "San Francisco",
       "state": "California",
-      "type": "Asian,
+      "type": "Asian",
       "name": "Panda Express",
       "image_url": "https://d1ralsognjng37.cloudfront.net/2c9841a7-c2e5-4202-bcb4-dc7cff46c668.jpeg"
       "created_at": "Mon, 25 Sep 2023 18:11:47 GMT",
@@ -347,7 +347,7 @@ Creates and returns a new spot.
       "errors": {
         "address": [
           "This field is required.",
-        ]
+        ],
         "city": [
           "This field is required."
         ],

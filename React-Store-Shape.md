@@ -14,8 +14,8 @@ store = {
     },
     singleRestaurant: {
       restaurantData,
-      User: {
-        userData,
+      Owner: {
+        ownerData,
       },
     },
   },

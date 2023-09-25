@@ -446,7 +446,7 @@ Updates and returns an existing restaurant.
       "errors": {
         "address": [
           "This field is required.",
-        ]
+        ],
         "city": [
           "This field is required."
         ],

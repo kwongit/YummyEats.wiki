@@ -6,7 +6,7 @@ This project utilizes Redux for managing state. The utilized store shape for man
 store = {
   session: {},
 
-  restaurant: {
+  restaurants: {
     allRestaurants: {
       [restaurantId]: {
         restaurantData,

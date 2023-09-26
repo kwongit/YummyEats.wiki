@@ -177,6 +177,8 @@ Returns all the restaurants.
           "image_url": "https://d1ralsognjng37.cloudfront.net/2c9841a7-c2e5-4202-bcb4-dc7cff46c668.jpeg"
           "created_at": "Mon, 25 Sep 2023 18:11:47 GMT",
           "updated_at": "Mon, 25 Sep 2023 18:11:47 GMT",
+          "avg_rating": 4.5,
+          "num_reviews": 2
         }
       ]
     }
@@ -221,6 +223,8 @@ Returns all the restaurants owned (created) by the current user.
           "image_url": "https://d1ralsognjng37.cloudfront.net/2c9841a7-c2e5-4202-bcb4-dc7cff46c668.jpeg"
           "created_at": "Mon, 25 Sep 2023 18:11:47 GMT",
           "updated_at": "Mon, 25 Sep 2023 18:11:47 GMT",
+          "avg_rating": 4.5,
+          "num_reviews": 2
         }
       ]
     }
@@ -263,6 +267,8 @@ Returns the details of a spot specified by its id.
       "image_url": "https://d1ralsognjng37.cloudfront.net/2c9841a7-c2e5-4202-bcb4-dc7cff46c668.jpeg"
       "created_at": "Mon, 25 Sep 2023 18:11:47 GMT",
       "updated_at": "Mon, 25 Sep 2023 18:11:47 GMT",
+      "avg_rating": 4.5,
+      "num_reviews": 2
     }
     ```
 

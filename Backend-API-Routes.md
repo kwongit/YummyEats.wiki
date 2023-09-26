@@ -509,3 +509,92 @@ Deletes an existing restaurant.
       "message": "Delete successful!"
     }
     ```
+
+## MENU ITEMS
+
+### Get all Menu Items of the Current Restaurant
+
+Returns all the menu items of the current restaurant.
+
+* Require Authentication: false
+* Request
+  <!--!!START SILENT -->
+  * Method: GET
+  * URL: /api/restaurants/:restaurantId/menuitems
+  <!--!!END -->
+  <!--!!ADD -->
+  <!-- * Method: ? -->
+  <!-- * URL: ? -->
+  <!--!!END_ADD -->
+  * Body: none
+
+* Successful Response
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    [
+        {
+            "calories": null,
+            "created_at": "Mon, 25 Sep 2023 19:56:55 GMT",
+            "description": "Combo includes a choice of regular signature side and a drink.",
+            "id": 7,
+            "imageUrl": "https://cdn.sanity.io/images/czqk28jt/prod_plk_us/040d6013f38b1d2958d5ea83cb807bd22365669a- 2000x1333.png",
+            "name": "Classic Chicken Sandwich Combo",
+            "price": 13.49,
+            "restaurantId": 2,
+            "updated_at": "Mon, 25 Sep 2023 19:56:55 GMT"
+        }
+    ]
+    ```
+
+### Get details of a Menu Item by Menu Item Id
+
+Returns the details of a menu item specified by its id.
+
+* Require Authentication: false
+* Request
+  <!--!!START SILENT -->
+  * Method: GET
+  * URL: /api/menuitems/:menuItemId
+  <!--!!END -->
+  <!--!!ADD -->
+  <!-- * Method: ? -->
+  <!-- * URL: ? -->
+  <!--!!END_ADD -->
+  * Body: none
+
+* Successful Response
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+        "calories": null,
+        "created_at": "Mon, 25 Sep 2023 19:56:55 GMT",
+        "description": "Includes a choice of regular signature side, a biscuit and a drink. *Weight based on pre-cooked shrimp weight.",
+        "id": 9,
+        "imageUrl": "https://cdn.sanity.io/images/czqk28jt/prod_plk_us/e3c9701e8f79342a66026736cd07481e4d16d0ee-2000x1333.png",
+        "name": "Quarter Pound Popcorn Shrimp Combo",
+        "price": 13.79,
+        "restaurantId": 2,
+        "updated_at": "Mon, 25 Sep 2023 19:56:55 GMT"
+    }
+    ```
+
+* Error response: Couldn't find a Spot with the specified id
+  * Status Code: 404
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "message": "Menu Item not found!"
+    }
+    ```
+

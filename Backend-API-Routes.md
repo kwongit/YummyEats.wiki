@@ -384,8 +384,8 @@ Updates and returns an existing restaurant.
 * Require proper authorization: Restaurant must belong to the current user
 * Request
   <!--!!START SILENT -->
-  * Method: POST
-  * URL: /api/restaurants/update/:restaurantId
+  * Method: PUT
+  * URL: /api/restaurants/:restaurantId
   <!--!!END -->
   <!--!!ADD -->
   <!-- * Method: ? -->
@@ -483,8 +483,8 @@ Deletes an existing restaurant.
 * Require proper authorization: Spot must belong to the current user
 * Request
   <!--!!START SILENT -->
-  * Method: GET
-  * URL: /delete/:restaurantId
+  * Method: DELETE
+  * URL: /api/restaurants/:restaurantId
   <!--!!END -->
   <!--!!ADD -->
   <!-- * Method: ? -->

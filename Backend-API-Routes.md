@@ -598,3 +598,102 @@ Returns the details of a menu item specified by its id.
     }
     ```
 
+### Create a Menu Item
+
+Creates and returns a new menu item.
+
+* Require Authentication: true
+* Request
+  <!--!!START SILENT -->
+  * Method: POST
+  * URL: /api/restaurants/:restaurantId/createmenuitem
+  <!--!!END -->
+  <!--!!ADD -->
+  <!-- * Method: ? -->
+  <!-- * URL: ? -->
+  <!--!!END_ADD -->
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+        "name": "Bourbon Street Chicken & Shrimp",
+        "size": "Medium"
+        "calories": 790,
+        "price": 29.19,
+        "description": "Let the good times roll with Cajun-seasoned chicken and blackened shrimp in buttery garlic and parsley, served sizzling on a cast iron platter with sautéed mushrooms and onions. Served with your choice of side.",
+        "image_url": "https://applebeescanada.com/wp-content/uploads/2020/12/bourbon-st-chicken-shrimp-mashed-potatoes-applebees-canada.jpg"
+    }
+    ```
+
+* Successful Response
+  * Status Code: 201
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+        "calories": 790,
+        "created_at": "Mon, 25 Sep 2023 19:56:55 GMT",
+        "description": "Let the good times roll with Cajun-seasoned chicken and blackened shrimp in buttery garlic and parsley, served sizzling on a cast iron platter with sautéed mushrooms and onions. Served with your choice of side.",
+        "id": 91,
+        "imageUrl": "https://applebeescanada.com/wp-content/uploads/2020/12/bourbon-st-chicken-shrimp-mashed-potatoes-applebees-canada.jpg",
+        "name": "Bourbon Street Chicken & Shrimp",
+        "price": 29.19,
+        "restaurantId": 2,
+        "updated_at": "Mon, 25 Sep 2023 19:56:55 GMT"
+    }
+    ```
+
+* Error Response: Body validation error
+  * Status Code: 400
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "errors": {
+        "calories": [
+          "Calories must be an integer greater than 0!",
+        ],
+        "name": [
+          "This field is required."
+        ],
+        "price": [
+          "Price must be between 0 and 10,000 USD!"
+        ]
+      }
+    }
+    ```
+
+### Delete a Menu Item
+
+Deletes an existing menu item.
+
+* Require Authentication: true
+* Require proper authorization: Menu item's restaurant must belong to the current user
+* Request
+  <!--!!START SILENT -->
+  * Method: DELETE
+  * URL: /api/menuitems/:menuitemId
+  <!--!!END -->
+  <!--!!ADD -->
+  <!-- * Method: ? -->
+  <!-- * URL: ? -->
+  <!--!!END_ADD -->
+  * Body: none
+
+* Successful Response
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "message": "Delete successful!"
+    }
+    ```

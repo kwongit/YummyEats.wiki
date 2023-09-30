@@ -1,6 +1,6 @@
 Welcome to the YummyEats Wiki Page!
 
-You can find our hosted app here: [<render-link.com>](https://yummy-eats.onrender.com/)
+You can find our hosted app here: [YummyEats](https://yummy-eats.onrender.com/)
 
 Contributors:
 * Danny Yum | https://github.com/dhyum9

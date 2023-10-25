@@ -791,3 +791,200 @@ Deletes an existing menu item.
       "message": "Delete successful!"
     }
     ```
+
+## Reviews
+
+### Get all Reviews of the Current User
+
+Returns all the menu items of the current restaurant.
+
+* Require Authentication: true
+* Request
+  <!--!!START SILENT -->
+  * Method: GET
+  * URL: /api/reviews/current
+  <!--!!END -->
+  <!--!!ADD -->
+  <!-- * Method: ? -->
+  <!-- * URL: ? -->
+  <!--!!END_ADD -->
+  * Body: none
+
+* Successful Response
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    [
+        {
+            "created_at": "Wed, 27 Sep 2023 20:33:57 GMT",
+            "id": 4,
+            "restaurant_id": 2,
+            "restaurant_name": "Popeyes",
+            "review": "Good food and good drinks",
+            "stars": 4
+            "updated_at": "Wed, 27 Sep 2023 20:33:57 GMT",
+            "user": "marnie",
+            "user_id": 2
+        }
+    ]
+    ```
+
+### Get all Reviews by Restaurant ID
+
+Returns all the reviews of a specific restaurant.
+
+* Require Authentication: false
+* Request
+  <!--!!START SILENT -->
+  * Method: GET
+  * URL: /api/restaurants/:restaurantId/reviews
+  <!--!!END -->
+  <!--!!ADD -->
+  <!-- * Method: ? -->
+  <!-- * URL: ? -->
+  <!--!!END_ADD -->
+  * Body: none
+
+* Successful Response
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    [
+        {
+            "created_at": "Wed, 27 Sep 2023 20:33:57 GMT",
+            "id": 4,
+            "restaurant_id": 2,
+            "restaurant_name": "Popeyes",
+            "review": "Good food and good drinks",
+            "stars": 4
+            "updated_at": "Wed, 27 Sep 2023 20:33:57 GMT",
+            "user": "marnie",
+            "user_id": 2
+        }
+    ]
+    ```
+
+### Create a Review
+
+Creates and returns a new review.
+
+* Require Authentication: true
+* Request
+  <!--!!START SILENT -->
+  * Method: POST
+  * URL: /api/restaurants/:restaurantId/createreview
+  <!--!!END -->
+  <!--!!ADD -->
+  <!-- * Method: ? -->
+  <!-- * URL: ? -->
+  <!--!!END_ADD -->
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+        "review": "It was alright.",
+        "stars": 2
+    }
+    ```
+
+* Successful Response
+  * Status Code: 201
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+        "created_at": "Wed, 25 Oct 2023 00:00:00 GMT",
+        "id": 33,
+        "restaurant_id": 2,
+        "restaurant_name": "Popeyes",
+        "review": "It was alright.",
+        "stars": 2,
+        "updated_at": "Wed, 25 Oct 2023 00:00:00 GMT",
+        "user": "marnie",
+        "user_id": 2
+    }
+    ```
+
+### Update a Review
+
+Updates and returns the new review.
+
+* Require Authentication: true
+* Request
+  <!--!!START SILENT -->
+  * Method: POST
+  * URL: /api/reviews/:reviewId/updatereview
+  <!--!!END -->
+  <!--!!ADD -->
+  <!-- * Method: ? -->
+  <!-- * URL: ? -->
+  <!--!!END_ADD -->
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+        "review": "It was actually pretty good!",
+        "stars": 5
+    }
+    ```
+
+* Successful Response
+  * Status Code: 201
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+        "created_at": "Wed, 25 Oct 2023 00:00:00 GMT",
+        "id": 33,
+        "restaurant_id": 2,
+        "restaurant_name": "Popeyes",
+        "review": "It was actually pretty good!",
+        "stars": 5,
+        "updated_at": "Wed, 25 Oct 2023 00:00:00 GMT",
+        "user": "marnie",
+        "user_id": 2
+    }
+    ```
+
+### Delete a Review
+
+Deletes an existing review.
+
+* Require Authentication: true
+* Require proper authorization: Review must belong to the current user
+* Request
+  <!--!!START SILENT -->
+  * Method: DELETE
+  * URL: /api/menuitems/:menuitemId
+  <!--!!END -->
+  <!--!!ADD -->
+  <!-- * Method: ? -->
+  <!-- * URL: ? -->
+  <!--!!END_ADD -->
+  * Body: none
+
+* Successful Response
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "message": "Delete successful!"
+    }
+    ```

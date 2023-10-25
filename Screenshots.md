@@ -4,7 +4,7 @@
 # Restaurant Details
 ![image](https://github.com/kwongit/YummyEats/assets/131625868/76f0472a-e972-4f90-8f38-76ae03357d3d)
 
-# # Restaurant Details - More Info Modal
+# Restaurant Details - More Info Modal
 ![image](https://github.com/kwongit/YummyEats/assets/131625868/f0e11b44-105a-46f5-b78e-153cf4cb490d)
 
 # Reviews

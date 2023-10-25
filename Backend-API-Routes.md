@@ -796,7 +796,7 @@ Deletes an existing menu item.
 
 ### Get all Reviews of the Current User
 
-Returns all the menu items of the current restaurant.
+Returns all the reviews of the current user.
 
 * Require Authentication: true
 * Request
